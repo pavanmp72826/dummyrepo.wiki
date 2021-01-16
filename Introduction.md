@@ -9,4 +9,4 @@ stamping machine is one of the principle machines in the stamping industry and t
 |2| Prakash| 123|
 |3| Ankita | xyz|
 |4| Jtoti| abc|
-|5| J. Pramod| 456|
+|5| J. Pramod| 581|
